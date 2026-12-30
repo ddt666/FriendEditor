@@ -26,7 +26,7 @@ namespace FriendEditor.Services
 
         public void Warning(string message)
         {
-            MessageBox.Show(message, "Warning", MessageBoxButton.OK, MessageBoxImage.Warning);
+            MessageBox.Show(message, "Warning！", MessageBoxButton.OK, MessageBoxImage.Warning);
         }
     }
 }
